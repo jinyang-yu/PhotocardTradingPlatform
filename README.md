@@ -1,4 +1,4 @@
-# team_13
+# K-POP Photocard Trading Platform
 This project’s contributors are Jinyang Yu, Joanna Feng, and June Wang.
 
 ## Project Summary
